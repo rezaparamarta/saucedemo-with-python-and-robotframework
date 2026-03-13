@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2 (Python 3.13.12 on win32)" generated="2026-03-14T00:12:42.325814" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Reza Paramarta\Downloads\myskill-robotframework\tests">
+<suite id="s1-s1" name="Login Test" source="C:\Users\Reza Paramarta\Downloads\myskill-robotframework\tests\login_test.robot">
+<test id="s1-s1-t1" name="Login With Valid Credentials" line="9">
+<kw name="Open SauceDemo Website" owner="keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:42.546643" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-14T00:12:42.546416" elapsed="2.265536"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-14T00:12:44.812610" elapsed="0.040903"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:44.853808" elapsed="0.065912"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:42.545845" elapsed="2.374066"/>
+</kw>
+<kw name="Enter Username" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:44.920873" elapsed="0.046915"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:44.968504" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:44.968104" elapsed="0.205511"/>
+</kw>
+<arg>${USERNAME_VALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:44.920390" elapsed="0.253858"/>
+</kw>
+<kw name="Enter Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:45.175834" elapsed="0.028379"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:45.204818" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:45.204484" elapsed="0.136804"/>
+</kw>
+<arg>${PASSWORD_VALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:45.175094" elapsed="0.166393"/>
+</kw>
+<kw name="Click Login Button" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:45.342858" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:45.342521" elapsed="0.148781"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:45.342033" elapsed="0.149543"/>
+</kw>
+<kw name="Verify Login Success" owner="keywords">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:45.510022" level="INFO">Current page contains element 'id=inventory_container'.</msg>
+<arg>id=inventory_container</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-03-14T00:12:45.492672" elapsed="0.017507"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:45.492158" elapsed="0.018163"/>
+</kw>
+<kw name="Close Browser Session" owner="keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-14T00:12:45.511356" elapsed="2.260799"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:45.510885" elapsed="2.261691"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:42.545099" elapsed="5.228524"/>
+</test>
+<test id="s1-s1-t2" name="Login With Invalid Password" line="15">
+<kw name="Open SauceDemo Website" owner="keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:47.777878" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-14T00:12:47.777474" elapsed="2.268441"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.046228" elapsed="0.057889"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.104445" elapsed="0.056818"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:47.776887" elapsed="2.384614"/>
+</kw>
+<kw name="Enter Username" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.163014" elapsed="0.031054"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:50.194928" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.194425" elapsed="0.192316"/>
+</kw>
+<arg>${USERNAME_VALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:50.162168" elapsed="0.224765"/>
+</kw>
+<kw name="Enter Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.388130" elapsed="0.037105"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:50.425950" level="INFO">Typing text 'wrong_pass' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.425518" elapsed="0.143334"/>
+</kw>
+<arg>${PASSWORD_INVALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:50.387552" elapsed="0.181574"/>
+</kw>
+<kw name="Click Login Button" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:50.570858" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.570527" elapsed="0.142336"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:50.569953" elapsed="0.143104"/>
+</kw>
+<kw name="Verify Login Failed" owner="keywords">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:50.760862" level="INFO">Current page contains text 'Epic sadface'.</msg>
+<arg>Epic sadface</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.714628" elapsed="0.046408"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:50.714187" elapsed="0.047037"/>
+</kw>
+<kw name="Close Browser Session" owner="keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-14T00:12:50.762994" elapsed="2.221309"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:50.762335" elapsed="2.223628"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:47.775747" elapsed="5.210698"/>
+</test>
+<test id="s1-s1-t3" name="Login With Invalid Username" line="21">
+<kw name="Open SauceDemo Website" owner="keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:52.991077" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-14T00:12:52.990608" elapsed="2.321107"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.312075" elapsed="0.048827"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.361262" elapsed="0.042286"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:52.989816" elapsed="2.413960"/>
+</kw>
+<kw name="Enter Username" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.405374" elapsed="0.024941"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:55.431450" level="INFO">Typing text 'wrong_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.430776" elapsed="0.172553"/>
+</kw>
+<arg>${USERNAME_INVALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:55.404476" elapsed="0.199080"/>
+</kw>
+<kw name="Enter Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.604886" elapsed="0.033664"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:55.639968" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.639159" elapsed="0.121277"/>
+</kw>
+<arg>${PASSWORD_VALID}</arg>
+<status status="PASS" start="2026-03-14T00:12:55.604283" elapsed="0.156402"/>
+</kw>
+<kw name="Click Login Button" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:55.763713" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.763360" elapsed="0.122513"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:55.762649" elapsed="0.123505"/>
+</kw>
+<kw name="Verify Login Failed" owner="keywords">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-14T00:12:55.907857" level="INFO">Current page contains text 'Epic sadface'.</msg>
+<arg>Epic sadface</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.887584" elapsed="0.020496"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:55.886920" elapsed="0.021382"/>
+</kw>
+<kw name="Close Browser Session" owner="keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-14T00:12:55.909813" elapsed="2.257737"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:55.909152" elapsed="2.258778"/>
+</kw>
+<status status="PASS" start="2026-03-14T00:12:52.988684" elapsed="5.180131"/>
+</test>
+<status status="PASS" start="2026-03-14T00:12:42.355278" elapsed="15.816507"/>
+</suite>
+<status status="PASS" start="2026-03-14T00:12:42.327594" elapsed="15.846584"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="3" fail="0" skip="0">Tests</stat>
+<stat name="Login Test" id="s1-s1" pass="3" fail="0" skip="0">Tests.Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
